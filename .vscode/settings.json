@@ -1,0 +1,6 @@
+{
+  "rust-analyzer.linkedProjects": [
+    // Blockchain, Crypto, and DeFi examples:
+    "./bcd/001-pow_blockchain/Cargo.toml"
+  ]
+}
